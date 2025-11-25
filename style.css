@@ -1,0 +1,218 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-image: url(img/bg-header-desktop.png);
+    background-size: cover;
+    background-position: center;
+
+
+    text-align: center;
+    padding: 70px 70px;
+
+}
+
+
+.logo {
+    width: 100px;
+    margin-bottom: 20px;
+
+}
+
+
+.header h1 {
+    font-size: 35px;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+
+}
+
+
+p {
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+
+.ios {
+    background-color: rgb(23, 179, 169);
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    margin: 7px;
+    color: white;
+}
+
+
+
+.mac {
+    background-color: rgb(102, 136, 255);
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    margin: 7px;
+    color: white;
+}
+
+.track {
+    width: 100%;
+    overflow: hidden;
+}
+
+.img1 {
+    float: left;
+    width: 50%;
+}
+
+.img1 img {
+    width: 100%;
+}
+
+.text {
+    float: left;
+    width: 30%;
+    margin: 16px;
+    font-size: large;
+    padding-left: 40px;
+    padding-top: 40px;
+
+}
+
+.text h2 {
+
+    margin: 0;
+    color: #4a4a4a;
+
+}
+
+.mar {
+    padding: 7px;
+}
+
+.access {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.access h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #4a4a4a;
+}
+
+.super {
+    text-align: center;
+}
+
+.super h2 {
+    color: #4a4a4a;
+    font-size: 30px;
+}
+
+.abo_el_icons {
+    overflow: hidden;
+    width: 100%;
+    padding-bottom: 15px;
+    padding-top: 15px;
+
+}
+
+.icons {
+    float: left;
+    width: 33.33%;
+    text-align: center;
+
+
+}
+
+.icons h3 {
+    color: #4a4a4a;
+}
+
+.logohat {
+    overflow: hidden;
+    width: 100%;
+}
+
+.media {
+    float: left;
+    width: 20%;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.same {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.same h2 {
+    font-size: 30px;
+    color: #4a4a4a;
+}
+
+.footer {
+    background: #f4f5f7;
+     padding: 40px ;
+     text-align: center;
+
+
+}
+
+.float {
+    width: 100%;
+    overflow: hidden;
+    text-align: center;
+   
+}
+
+
+.logoc {
+    float: left;
+    text-align: center;
+    width: 30%;
+
+}
+
+.logoc img {
+    width: 70px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+}
+
+
+.column {
+    float: left;
+    margin-right: 30px;
+    padding-left: 30px;
+    
+
+}
+
+.column p {
+    margin-left: 40px;
+    text-align: center;
+}
+
+.social {
+    float: left;
+    text-align: center;
+    margin-left: 50px;
+    padding: 20px;
+}
+
+
+.social img {
+    float: left;
+    width: 25px;
+    margin: 10px;
+}
